@@ -1,0 +1,4 @@
+We are looking for an entry-level Python developer.
+Required skills: Python, SQL, HTML, CSS, JavaScript, problem solving and communication.
+The candidate should understand data structures, REST API development and databases.
+Knowledge of Flask, React or machine learning is an advantage.
